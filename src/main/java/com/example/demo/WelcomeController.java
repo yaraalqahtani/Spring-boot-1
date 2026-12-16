@@ -77,5 +77,10 @@ public String javaBootcampsMessage(){
     return "dear trainer your comfort zone ends here !" +
             "  welcome to world of endless debugging <: ";
 }
+    @GetMapping("/Message")
+    public String Message(){
+        return "hello";
+    }
+
 
 }
